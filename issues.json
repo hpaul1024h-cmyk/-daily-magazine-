@@ -1,0 +1,42 @@
+[
+ {
+  "date": "2026-12-20",
+  "label": "2026년 12월 20일 일요일",
+  "title": "증명하는 AI",
+  "lead": "증명하는 AI",
+  "org": "Google Research",
+  "more": [
+   "AI의 결정, 사람은 얼마나 알까",
+   "빠르고 싼 기본 모델",
+   "내 PC에서 돌아가는 모델"
+  ],
+  "count": 6,
+  "color": "#D7263D",
+  "glow": "#FF6B78",
+  "ink": "#121212",
+  "soft": "#F7D9D4",
+  "colorName": "레드",
+  "page": "issues/2026-12-20.html",
+  "thumb": "issues/2026-12-20.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "label": "2026년 12월 19일 토요일",
+  "title": "질문을 만드는 AI",
+  "lead": "질문을 만드는 AI",
+  "org": "Anthropic",
+  "more": [
+   "전문가가 직접 길들이는 모델",
+   "영상과 문장과 세포를 한 공간에",
+   "GPU 한 장으로 도는 오픈 모델"
+  ],
+  "count": 7,
+  "color": "#B3145A",
+  "glow": "#FF6FAE",
+  "ink": "#1A0C13",
+  "soft": "#F8D6E5",
+  "colorName": "마젠타",
+  "page": "issues/2026-12-19.html",
+  "thumb": "issues/2026-12-19.jpg"
+ }
+]
