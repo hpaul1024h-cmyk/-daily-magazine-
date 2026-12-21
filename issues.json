@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-12-21",
+  "label": "2026년 12월 21일 월요일",
+  "title": "난제에 도전한 AI",
+  "lead": "밀레니엄 난제에 도전한 AI",
+  "org": "OpenAI",
+  "more": [
+   "AI가 가게를 맡으면",
+   "일본이 직접 만든 모델",
+   "30B로 짜는 코드"
+  ],
+  "count": 5,
+  "color": "#1E4FD8",
+  "glow": "#7FA2FF",
+  "ink": "#0D1526",
+  "soft": "#DCE5FB",
+  "colorName": "코발트",
+  "page": "issues/2026-12-21.html",
+  "thumb": ""
+ },
+ {
   "date": "2026-12-20",
   "label": "2026년 12월 20일 일요일",
   "title": "증명하는 AI",
