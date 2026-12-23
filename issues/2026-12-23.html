@@ -182,7 +182,14 @@ a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
         }
       ],
       "quote": "AI가 다음 AI를 만드는 속도를, 사람이 안전을 확인할 수 있는 속도에 맞추려는 첫 실험이에요.",
-      "art": "rings"
+      "art": "rings",
+      "photo": {
+        "file": "2026-12-23/s1-speed.jpg",
+        "alt": "'SPEED LIMIT 45', 'NIGHT 35', 'STRICTLY ENFORCED'라고 적힌 도로 속도 제한 표지판",
+        "credit": "Daniel Schwen · CC BY-SA 4.0 · Wikimedia Commons",
+        "link": "https://commons.wikimedia.org/wiki/File:Night_speed_limit.jpg",
+        "src": "2026-12-23/s1-speed.jpg"
+      }
     },
     {
       "org": "OpenAI",
@@ -209,7 +216,14 @@ a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
         }
       ],
       "quote": "",
-      "art": "chip"
+      "art": "chip",
+      "photo": {
+        "file": "2026-12-23/s2-control.jpg",
+        "alt": "계기판과 스위치가 빼곡한 발전소 중앙 제어실 조작반 (오스트리아 츠벤텐도르프)",
+        "credit": "Stefan Just · CC BY-SA 3.0 · Wikimedia Commons",
+        "link": "https://commons.wikimedia.org/wiki/File:AKW_Zwentendorf_inside_4.jpg",
+        "src": "2026-12-23/s2-control.jpg"
+      }
     },
     {
       "org": "Mistral AI",
@@ -549,7 +563,7 @@ rings(label,seed){
   return svg(label,C.blush,c);
 }};
 const art=(k,label,seed)=>(ART[k]||ART.rings)(label,seed);
-const okPh=p=>p&&typeof p.src==='string'&&/^data:image\/(jpeg|png|webp);base64,/.test(p.src);
+const okPh=p=>p&&typeof p.src==='string'&&/^(data:image\/(jpeg|png|webp);base64,|[\w\-]+(\/[\w\-]+)*\.(jpe?g|png|webp)$)/.test(p.src);
 const img=(p,tag,cls)=>`<${tag} class="ph${cls?' '+cls:''}"><img src="${esc(p.src)}" alt="${esc(p.alt)}" loading="lazy" decoding="async">${p.credit?`<${tag=='figure'?'figcaption':'span class="cr"'}>사진 · ${esc(p.credit)}</${tag=='figure'?'figcaption':'span'}>`:''}</${tag}>`;
 
 const figs=a=>a&&a.length?`<div class="figs">${a.map(x=>`<div class="fig"><b>${esc(x.v)}</b><span>${esc(x.l)}</span></div>`).join('')}</div>`:'';
