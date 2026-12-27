@@ -1,5 +1,65 @@
 [
  {
+  "date": "2026-12-27",
+  "label": "2026년 12월 27일 일요일",
+  "title": "통과했는데 망가진 게임",
+  "lead": "통과했는데 망가진 게임",
+  "org": "arXiv 논문",
+  "more": [
+   "AI 심사위원의 취향",
+   "뇌 신호에 공통 언어를",
+   "미래를 그려 보는 로봇이 이겼다"
+  ],
+  "count": 5,
+  "color": "#D7263D",
+  "glow": "#FF6B78",
+  "ink": "#121212",
+  "soft": "#F7D9D4",
+  "colorName": "레드",
+  "page": "issues/2026-12-27.html",
+  "thumb": "issues/2026-12-27.jpg"
+ },
+ {
+  "date": "2026-12-26",
+  "label": "2026년 12월 26일 토요일",
+  "title": "물러서는 AI 의사",
+  "lead": "물러서는 AI 의사",
+  "org": "Weill Cornell Medicine · Harvard Medical School",
+  "more": [
+   "스스로 고쳐 가는 로봇 두뇌",
+   "제 작업대를 고치는 AI",
+   "회의 뒤 정리는 아직 사람 몫"
+  ],
+  "count": 5,
+  "color": "#B3145A",
+  "glow": "#FF6FAE",
+  "ink": "#1A0C13",
+  "soft": "#F8D6E5",
+  "colorName": "마젠타",
+  "page": "issues/2026-12-26.html",
+  "thumb": "issues/2026-12-26.jpg"
+ },
+ {
+  "date": "2026-12-25",
+  "label": "2026년 12월 25일 금요일",
+  "title": "시험대에 선 Gemini 4",
+  "lead": "의사 시험대에 선 Gemini 4",
+  "org": "Google",
+  "more": [
+   "\"다 했어요\"를 다시 돌려 보니",
+   "GPU 코드를 짜는 에이전트",
+   "싸고 빠른 100만 토큰 모델"
+  ],
+  "count": 5,
+  "color": "#006E78",
+  "glow": "#3CCAD6",
+  "ink": "#091A1C",
+  "soft": "#D0EDEF",
+  "colorName": "틸",
+  "page": "issues/2026-12-25.html",
+  "thumb": "issues/2026-12-25.jpg"
+ },
+ {
   "date": "2026-12-24",
   "label": "2026년 12월 24일 목요일",
   "title": "감시망의 빈틈",
