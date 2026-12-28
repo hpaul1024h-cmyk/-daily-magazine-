@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-12-28",
+  "label": "2026년 12월 28일 월요일",
+  "title": "AI의 난제 증명, 이번엔 나머지 공식까지",
+  "lead": "AI의 난제 증명, 이번엔 나머지 공식까지",
+  "org": "OpenAI",
+  "more": [
+   "AI가 설계한 AI 칩",
+   "Gemini, 암호 깨기에 빗장을 걸다",
+   "꼼수를 아는 AI의 속마음"
+  ],
+  "count": 5,
+  "color": "#1E4FD8",
+  "glow": "#7FA2FF",
+  "ink": "#0D1526",
+  "soft": "#DCE5FB",
+  "colorName": "코발트",
+  "page": "issues/2026-12-28.html",
+  "thumb": "issues/2026-12-28.jpg"
+ },
+ {
   "date": "2026-12-27",
   "label": "2026년 12월 27일 일요일",
   "title": "고칠수록 망가지는 AI 코딩",
